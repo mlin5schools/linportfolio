@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ming Chin Lin — Executive Assistant Principal Resume</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232C4A6E'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='26' fill='%23FFFFFF' text-anchor='middle' dominant-baseline='middle'%3EML%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Open+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --linen: #FAF8F4;
+      --ink: #202124;
+      --body: #2B2D30;
+      --muted: #5F6368;
+      --border: #E5E2DC;
+      --slate: #2C4A6E;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--linen);
+      color: var(--body);
+      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 8.5pt;
+      line-height: 1.46;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Screen-only toolbar */
+    .print-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--white);
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding: 11px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+    }
+
+    .print-bar strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .print-btn {
+      background: var(--slate);
+      color: var(--white);
+      border: none;
+      border-radius: 0;
+      padding: 8px 18px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: #223B58;
+    }
+
+    /* US Letter sheet styling on screen */
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 26px auto;
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 0.46in 0.58in 0.38in;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    .resume-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 11px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      position: relative;
+    }
+
+    .resume-header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 56px;
+      height: 2px;
+      background: var(--slate);
+    }
+
+    .name {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 24.5pt;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+      line-height: 1.06;
+      margin: 0;
+    }
+
+    .headline {
+      font-size: 8.7pt;
+      font-weight: 600;
+      color: var(--slate);
+      margin-top: 5px;
+      letter-spacing: 0.02em;
+    }
+
+    .sub-cred {
+      font-size: 7.7pt;
+      color: var(--muted);
+      margin-top: 3px;
+      letter-spacing: 0.01em;
+    }
+
+    .contact {
+      text-align: right;
+      font-size: 8pt;
+      color: var(--muted);
+      line-height: 1.54;
+      white-space: nowrap;
+    }
+
+    .contact strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .contact a {
+      color: var(--slate);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Section Headings */
+    h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11pt;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 15px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: 0.01em;
+    }
+
+    .summary {
+      font-size: 8.55pt;
+      line-height: 1.52;
+      color: var(--body);
+      margin: 0 0 13px;
+      max-width: 100%;
+    }
+
+    /* Clean Open Hairline Impact Strip (Zero Shaded Boxes) */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: var(--white);
+      margin: 2px 0 4px;
+    }
+
+    .kpi {
+      padding: 10px 10px 10px 12px;
+      border-right: 1px solid var(--border);
+    }
+
+    .kpi:first-child {
+      padding-left: 2px;
+    }
+
+    .kpi:last-child {
+      border-right: none;
+      padding-right: 2px;
+    }
+
+    .kpi-num {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 13.5pt;
+      font-weight: 500;
+      color: var(--slate);
+      line-height: 1.1;
+    }
+
+    .kpi-label {
+      font-size: 6.7pt;
+      font-weight: 600;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 3px;
+    }
+
+    .kpi-sub {
+      font-size: 7.1pt;
+      color: var(--muted);
+      margin-top: 2px;
+      line-height: 1.32;
+    }
+
+    /* Experience Blocks */
+    .role-block {
+      margin-bottom: 10px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .role-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+
+    .role-org {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10pt;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .role-dates {
+      font-size: 7.2pt;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--slate);
+      white-space: nowrap;
+    }
+
+    .role-title {
+      font-size: 8.15pt;
+      font-weight: 400;
+      font-style: italic;
+      color: var(--muted);
+      margin: 2px 0 7px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 14px;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      margin-bottom: 5px;
+      font-size: 8.2pt;
+      line-height: 1.44;
+      color: var(--body);
+    }
+
+    li::before {
+      content: "•";
+      position: absolute;
+      left: -11px;
+      top: 0;
+      color: var(--slate);
+      font-size: 8pt;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Two-column bottom grid for Credentials & Education */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .cred-item {
+      margin-bottom: 6px;
+      font-size: 8.1pt;
+      line-height: 1.38;
+    }
+
+    .cred-item strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .cred-meta {
+      color: var(--muted);
+      font-size: 7.65pt;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    /* Clean Hairline Competencies List (Zero Heavy Shaded Box) */
+    .comp-list {
+      margin-top: 2px;
+      border-top: none;
+    }
+
+    .comp-item {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 12px;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 7.95pt;
+      line-height: 1.46;
+      color: var(--body);
+      break-inside: avoid;
+    }
+
+    .comp-item:last-child {
+      border-bottom: none;
+    }
+
+    .comp-item strong {
+      font-size: 7pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--slate);
+      padding-top: 1px;
+    }
+
+    .resume-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.2pt;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+    }
+
+    /* Page break control */
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    @page {
+      size: letter;
+      margin: 0.42in 0.5in 0.36in;
+    }
+
+    @media print {
+
+      html,
+      body {
+        background: var(--white);
+      }
+
+      .print-bar {
+        display: none !important;
+      }
+
+      .sheet {
+        width: auto;
+        min-height: 0;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+
+      .resume-footer {
+        margin-top: 14px;
+      }
+
+      .page-break {
+        margin-top: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="print-bar">
+    <div>
+      <strong>AP Resume</strong> — Personal street address &amp; cell phone removed. Enable
+      <em>Background Graphics</em> when saving as PDF.
+    </div>
+    <button class="print-btn" onclick="window.print()">Save / Print as 2-Page PDF</button>
+  </div>
+
+  <!-- PAGE 1 -->
+  <main class="sheet">
+    <header class="resume-header">
+      <div>
+        <h1 class="name">Ming Chin Lin</h1>
+        <div class="headline">Assistant Principal &nbsp;|&nbsp; Instructional Supervision, Dual Language &amp;
+          Continuous Improvement</div>
+        <div class="sub-cred">NYSED Professional SDL, SBL &amp; ESOL (K–12) &middot; NYC DOE Eligible Principal Pool
+          &middot; Bilingual English / Mandarin</div>
+      </div>
+      <div class="contact">
+        <strong>Brooklyn, NY</strong><br />
+        <a href="mailto:mlin5@schools.nyc.gov">mlin5@schools.nyc.gov</a><br />
+        <span>DBN 20K170 &middot; District 20</span>
+      </div>
+    </header>
+
+    <p class="summary">
+      Dedicated NYC Public Schools leader (NYC DOE Eligible Principal Pool; completed the NYCPS Aspiring Principal
+      Fellowship) with more than 22 years serving Brooklyn students, teachers, and families, including five years as
+      Assistant Principal at P.S. 170 The Ralph A. Fabrizio School (20K170) and 17 years teaching ENL, English, and
+      Social Studies at New Utrecht High School. Committed to looking at every decision through multiple lenses,
+      supporting teachers with honest and respectful collaboration, building strong student intervention systems, and
+      nurturing Brooklyn’s first K–5 English/Mandarin Dual Language Model Site.
+    </p>
+
+    <div class="impact-grid">
+      <div class="kpi">
+        <div class="kpi-num">#3 of 42</div>
+        <div class="kpi-label">2026 D20 Math</div>
+        <div class="kpi-sub">91.4% (Top 6% NYC); #5 IEP &amp; #7 MLL Math</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">+5 pts</div>
+        <div class="kpi-label">ELA vs. District 20</div>
+        <div class="kpi-sub">Widened 4 yrs: &minus;1 &rarr; +2 &rarr; +3 &rarr; +5 (+14 vs. NYC)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">100% / 93.7%</div>
+        <div class="kpi-label">2025 Dual Language</div>
+        <div class="kpi-sub">Math / ELA (+27.7 / +26.5 vs. D20); 70.7% MS offers</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">4 / 4</div>
+        <div class="kpi-label">DOE Snapshots (4 Yrs)</div>
+        <div class="kpi-sub">“Excellent” 2022–26; 99% Family Survey Award</div>
+      </div>
+    </div>
+
+    <h2>Administrative &amp; School Leadership Experience</h2>
+
+    <section class="role-block">
+      <div class="role-head">
+        <div class="role-org">P.S. 170 — The Ralph A. Fabrizio School (20K170), District 20, Brooklyn, NY</div>
+        <div class="role-dates">May 2022 – Present</div>
+      </div>
+      <div class="role-title">Assistant Principal (K–5) &middot; Instructional Supervision, Dual Language &amp;
+        Continuous Improvement</div>
+      <ul>
+        <li><strong>Staff Supervision &amp; Coaching:</strong> Directly supervise and evaluate 25+ teachers and
+          paraprofessionals annually across assigned grades (Grades K–3, 2022–2025; Grades 3–4, 2025–2027) and Dual
+          Language while supervising whole-school staff; lead weekly walkthroughs, Danielson Advance coaching, UbD
+          backward-design planning, and peer intervisitations that build collaborative grade teams and strengthen
+          questioning, engagement, and student discourse.</li>
+        <li><strong>Continuous Improvement &amp; Literacy PDSA:</strong> Drive the school’s continuous improvement plan
+          through <em>HMH Into Reading</em> Deep Comprehension Plan–Do–Study–Act (PDSA) cycles aligned with citywide NYC
+          Reads and District 20 priorities; facilitate staff professional development on text internalization,
+          text-dependent questions (TDQs), the 4-Box Planning Protocol, and collaborative student-writing analysis.</li>
+        <li><strong>Dual Language Model Site Leadership:</strong> Direct Brooklyn’s first K–5 side-by-side 50/50
+          English/Mandarin Dual Language Model Site, leading cross-grade professional development, assessment
+          calibration, bilingual curriculum nights, and family outreach to sustain enrollment and trust (2025: 93.7% ELA
+          / 100.0% Math; 2026: 70.7% screened middle school offers, 29 of 41 admitted to selective programs).</li>
+        <li><strong>Student Intervention &amp; School-Wide Outcomes:</strong> Lead Grades 2–5 Tier 2 student
+          intervention programs using <em>i-Ready, Acadience</em>, and <em>STARS Classroom</em> scheduling (~20
+          students/grade) aligned to <em>Wilson Fundations, SPIRE, Sound Sensible</em>, and <em>Phonics for Reading</em>
+          (~10 students/grade exiting each cycle, 2022–2025), contributing to #3 District 20 Math (91.4%), #5 IEP Math
+          (52.8%), #7 MLL Math (58.4%), and four consecutive years of 4/4 “Excellent” NYC DOE ratings.</li>
+        <li><strong>Family, University &amp; District Partnerships:</strong> Partner with parents, staff, SLT, and
+          community groups to sustain 99% family survey participation and 98% trust; build preservice educator pipelines
+          with NYU, Columbia University, Hunter College, Brooklyn College, and the College of Staten Island (CSI);
+          hosted Chancellor Melissa Aviles-Ramos (Oct 2024), helped organize the Feb 2024 Cultural Festival, and
+          represented P.S. 170 at May 2026 District 20 CEC recognition.</li>
+      </ul>
+    </section>
+
+    <section class="role-block" style="margin-top:18px;border-top:1px solid #E5E2DC;padding-top:14px;">
+      <div class="role-head" style="margin-bottom:8px;">
+        <div class="role-org">Selected Recognition &amp; School Honors</div>
+        <div class="role-dates">2022–2026</div>
+      </div>
+      <ul>
+        <li><strong>Blue Ribbon Schools of Excellence Lighthouse School</strong> &amp; four consecutive years of 4/4
+          “Excellent” NYC DOE Snapshot ratings across all public accountability areas (2022–23 through 2025–26).</li>
+        <li><strong>NYC Schools Chancellor Classroom Visit (Oct 2024):</strong> Welcomed Chancellor Melissa Aviles-Ramos
+          and Superintendent Dr. David Pretto into K–5 Dual Language classrooms to showcase bilingual instruction and
+          student work.</li>
+        <li><strong>District 20 Community Education Council Recognition (May 2026):</strong> Represented P.S. 170 on
+          stage alongside staff, students, and Superintendent Dr. David Pretto.</li>
+      </ul>
+    </section>
+
+    <div class="resume-footer">
+      <span>Ming Chin Lin &middot; Assistant Principal Resume</span>
+      <span>Page 1 of 2</span>
+    </div>
+  </main>
+
+  <!-- PAGE 2 -->
+  <main class="sheet page-break">
+    <header class="resume-header" style="padding-bottom:8px;margin-bottom:14px;">
+      <div>
+        <div class="name" style="font-size:15pt;">Ming Chin Lin</div>
+        <div class="sub-cred">Assistant Principal &middot; P.S. 170 (20K170) &middot; Brooklyn, NY &middot;
+          mlin5@schools.nyc.gov</div>
+      </div>
+      <div class="contact">Page 2 of 2</div>
+    </header>
+
+    <h2 style="margin-top:4px;">Prior Instructional Leadership &amp; Teaching Experience</h2>
+
+    <section class="role-block">
+      <div class="role-head">
+        <div class="role-org">New Utrecht High School, Brooklyn, NY</div>
+        <div class="role-dates">Sept 2005 – May 2022</div>
+      </div>
+      <div class="role-title">Teacher of ENL, English &amp; Social Studies &middot; ILT Lead &amp; Mentor Teacher (17
+        Years)</div>
+      <ul>
+        <li><strong>Sustained Teaching Excellence &amp; Mentoring:</strong> Earned multiple years of Highly Effective
+          ratings and maintained Effective or above ratings throughout all 17 years of service; served as a mentor
+          teacher and new-teacher coach supporting colleagues’ lesson design, classroom climate, and reflective growth.
+        </li>
+        <li><strong>Curriculum Leadership &amp; ILT:</strong> Led the Instructional Leadership Team (ILT) and served as
+          a curriculum writer and department leader, collaborating with administration to author and refine ENL Literacy
+          1–2 and Levels 1–4 curriculum maps aligned to state standards.</li>
+        <li><strong>NYS Seal of Biliteracy Founder:</strong> Founded and coordinated the school’s New York State Seal of
+          Biliteracy Committee, expanding access to advanced multilingual credentials and celebratory student pathways.
+        </li>
+        <li><strong>Instruction &amp; College and Career Readiness:</strong> Taught ENL Literacy, Levels 1–2,
+          Communication Workshop, Grades 11–12 English and Regents Preparation, Integrated Co-Teaching (ICT) classes,
+          and Global and U.S. History, differentiating instruction for multilingual learners and students with IEPs
+          while advising students toward college and career readiness.</li>
+        <li><strong>Turnkey Professional Learning &amp; Equity:</strong> Completed South Brooklyn PD workshops and
+          Culturally Responsive-Sustaining Education (CR-SE) training, sharing practical strategies with department
+          teams and developing interdisciplinary, portfolio-based units.</li>
+      </ul>
+    </section>
+
+    <h2>Community &amp; School Governance Leadership</h2>
+
+    <section class="role-block">
+      <div class="role-head">
+        <div class="role-org">Brooklyn School of Inquiry (BSI) Parent Teacher Organization, Brooklyn, NY</div>
+        <div class="role-dates">June 2017 – June 2019</div>
+      </div>
+      <div class="role-title">Co-President &middot; School Leadership Team (SLT) Representative</div>
+      <ul>
+        <li><strong>Leadership Transition &amp; Trust Building:</strong> Welcomed the incoming principal, facilitated a
+          smooth community transition between administrations, and strengthened cooperative working relationships
+          between parents and staff.</li>
+        <li><strong>Governance, Budget &amp; Oversight:</strong> Represented families at monthly School Leadership Team
+          (SLT), Executive Board, General PTO, and committee meetings; oversaw committee work and achieved annual
+          fundraising budget goals.</li>
+        <li><strong>Program Review &amp; Community Advocacy:</strong> Evaluated enrichment programs in partnership with
+          the principal and co-hosted a school-wide Asian American and Pacific Islander (AAPI) community-building forum.
+        </li>
+      </ul>
+    </section>
+
+    <div class="two-col" style="margin-top:10px;">
+      <div>
+        <h2>Certifications &amp; Readiness</h2>
+        <div class="cred-item">
+          <strong>NYC DOE Eligible Principal Pool</strong><br />
+          <span class="cred-meta">Completed NYCPS Aspiring Principal Fellowship</span>
+        </div>
+        <div class="cred-item">
+          <strong>NYSED School District Leader (SDL)</strong><br />
+          <span class="cred-meta">Professional License (non-expiring)</span>
+        </div>
+        <div class="cred-item">
+          <strong>NYSED School Building Leader (SBL)</strong><br />
+          <span class="cred-meta">Initial &amp; Professional Licenses (non-expiring)</span>
+        </div>
+        <div class="cred-item">
+          <strong>NYSED ESOL Teacher License (K–12)</strong><br />
+          <span class="cred-meta">Professional License (non-expiring)</span>
+        </div>
+        <div class="cred-item">
+          <strong>Taiwan Teacher License — English</strong><br />
+          <span class="cred-meta">All Grades</span>
+        </div>
+      </div>
+
+      <div>
+        <h2>Education</h2>
+        <div class="cred-item">
+          <strong>The College of Saint Rose</strong>, New York<br />
+          <span class="cred-meta">M.S. in Educational Leadership &middot; <span class="nowrap">June 2019 – Dec
+              2020</span></span>
+        </div>
+        <div class="cred-item">
+          <strong>New York University</strong>, New York<br />
+          <span class="cred-meta">M.A. in Teaching English to Speakers of Other Languages &middot; <span
+              class="nowrap">Sept 2002 – Jan 2004</span></span>
+        </div>
+        <div class="cred-item">
+          <strong>National Chengchi University</strong>, Taipei, Taiwan<br />
+          <span class="cred-meta">B.A. in English &middot; Minor: Education &amp; Int’l Business &middot; <span
+              class="nowrap">Sept 1997 – June 2001</span></span>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px;">Core Competencies, Systems &amp; Languages</h2>
+    <div class="comp-list">
+      <div class="comp-item">
+        <strong>Languages</strong>
+        <span>Bilingual in English and Mandarin Chinese</span>
+      </div>
+      <div class="comp-item">
+        <strong>Leadership &amp; Instruction</strong>
+        <span>Danielson Advance &middot; PDSA Inquiry Cycles &middot; UbD Backward Design &middot; Differentiated &amp;
+          CR-SE Instruction &middot; Teacher Coaching &amp; Mentoring &middot; Continuous Improvement Planning &middot;
+          Family &amp; Community Partnerships &middot; Whole-Child &amp; College/Career Readiness</span>
+      </div>
+      <div class="comp-item">
+        <strong>Programs &amp; Systems</strong>
+        <span>NYC Reads (<em>HMH Into Reading</em>) &middot; K–5 Dual Language &middot; MTSS / Tier 2 &middot;
+          <em>i-Ready</em> &middot; <em>Acadience</em> &middot; <em>STARS Classroom</em> &middot; <em>Wilson
+            Fundations</em> &middot; <em>SPIRE</em> &middot; <em>Sound Sensible</em> &middot; <em>Phonics for
+            Reading</em> &middot; SLT &amp; School Planning</span>
+      </div>
+    </div>
+
+    <div class="resume-footer">
+      <span>Ming Chin Lin &middot; P.S. 170 The Ralph A. Fabrizio School (DBN: 20K170)</span>
+      <span>Brooklyn, NY &middot; mlin5@schools.nyc.gov</span>
+    </div>
+  </main>
+</body>
+
+</html>
