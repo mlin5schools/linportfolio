@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4-Year NYS State Test Performance (Interactive 3D) | Ming Chin Lin â€” P.S. 170</title>
+  <title>4-Year NYS State Test Performance (Interactive 3D) | Ming Chin Lin — P.S. 170</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FAF8F4'/%3E%3Crect x='5' y='17' width='5' height='10' fill='%23DDD8CE'/%3E%3Crect x='13.5' y='12' width='5' height='15' fill='%239C968E'/%3E%3Crect x='22' y='6' width='5' height='21' fill='%232C4A6E'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -799,14 +799,14 @@
       'use strict';
 
       var DATA = [
-        { subject: 'ela', label: 'ELA', year: '22â€“23', fullYear: '2022â€“23', ps170: 61, d20: 62, nyc: 50 },
-        { subject: 'ela', label: 'ELA', year: '23â€“24', fullYear: '2023â€“24', ps170: 59, d20: 57, nyc: 47 },
-        { subject: 'ela', label: 'ELA', year: '24â€“25', fullYear: '2024â€“25', ps170: 71, d20: 68, nyc: 58 },
-        { subject: 'ela', label: 'ELA', year: '25â€“26', fullYear: '2025â€“26', ps170: 61, d20: 56, nyc: 47 },
-        { subject: 'math', label: 'Math', year: '22â€“23', fullYear: '2022â€“23', ps170: 77, d20: 69, nyc: 53 },
-        { subject: 'math', label: 'Math', year: '23â€“24', fullYear: '2023â€“24', ps170: 78, d20: 70, nyc: 55 },
-        { subject: 'math', label: 'Math', year: '24â€“25', fullYear: '2024â€“25', ps170: 83, d20: 74, nyc: 60 },
-        { subject: 'math', label: 'Math', year: '25â€“26', fullYear: '2025â€“26', ps170: 82, d20: 73, nyc: 60 }
+        { subject: 'ela', label: 'ELA', year: '22\u201323', fullYear: '2022\u201323', ps170: 61, d20: 62, nyc: 50 },
+        { subject: 'ela', label: 'ELA', year: '23\u201324', fullYear: '2023\u201324', ps170: 59, d20: 57, nyc: 47 },
+        { subject: 'ela', label: 'ELA', year: '24\u201325', fullYear: '2024\u201325', ps170: 71, d20: 68, nyc: 58 },
+        { subject: 'ela', label: 'ELA', year: '25\u201326', fullYear: '2025\u201326', ps170: 61, d20: 56, nyc: 47 },
+        { subject: 'math', label: 'Math', year: '22\u201323', fullYear: '2022\u201323', ps170: 77, d20: 69, nyc: 53 },
+        { subject: 'math', label: 'Math', year: '23\u201324', fullYear: '2023\u201324', ps170: 78, d20: 70, nyc: 55 },
+        { subject: 'math', label: 'Math', year: '24\u201325', fullYear: '2024\u201325', ps170: 83, d20: 74, nyc: 60 },
+        { subject: 'math', label: 'Math', year: '25\u201326', fullYear: '2025\u201326', ps170: 82, d20: 73, nyc: 60 }
       ];
 
       var SERIES_META = {
@@ -827,7 +827,7 @@
         rotX: DEFAULT_ROTX,
         rotY: DEFAULT_ROTY,
         lockedKey: null,
-        activeKey: 'math|24â€“25|ps170'
+        activeKey: 'math|24\u201325|ps170'
       };
 
       var scene3d = document.getElementById('scene3d');
@@ -1370,7 +1370,7 @@
 
       // Initialize
       buildScene();
-      var initialEntry = barEntries.find(function (e) { return e.key === 'math|24â€“25|ps170'; });
+      var initialEntry = barEntries.find(function (e) { return e.key === 'math|24\u201325|ps170'; });
       if (initialEntry) updateReadout(initialEntry.row, initialEntry.series, false);
     })();
   </script>
